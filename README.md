@@ -37,3 +37,5 @@ python main.py
 * LLM integration (OpenAI / Claude)
 * Memory system
 * Web UI
+
+![demo](<img width="723" height="164" alt="结果" src="https://github.com/user-attachments/assets/39f13315-3b44-48ef-ad3a-a490f03b665d" />)
